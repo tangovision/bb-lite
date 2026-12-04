@@ -27,8 +27,8 @@
     "@bb/tunnel-client": "workspace:*",
     "@bb/tunnel-contract": "workspace:*",
     "better-sqlite3": "12.10.0",
-    "ws": "^8.18.0",
-    "zod": "^4.3.6"
+    "ws": "^8.23.0",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@bb/runner": "workspace:*",
@@ -38,6 +38,6 @@
     "@types/ws": "^8.18.1",
     "react": "^19.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vitest": "^4.1.1"
+    "vitest": "^4.1.11"
   }
 }

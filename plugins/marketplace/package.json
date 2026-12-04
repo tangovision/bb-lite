@@ -27,7 +27,7 @@
     "@bb/plugin": "workspace:*",
     "@bb/shared-ui": "workspace:*",
     "bb-plugin-plugin-dev": "workspace:*",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
@@ -36,6 +36,6 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vitest": "^4.1.1"
+    "vitest": "^4.1.11"
   }
 }

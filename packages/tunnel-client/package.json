@@ -16,13 +16,13 @@
   },
   "dependencies": {
     "@bb/tunnel-contract": "workspace:*",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@bb/tsconfig": "workspace:*",
     "@types/node": "^22.0.0",
     "@types/ws": "^8.18.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.11"
   }
 }

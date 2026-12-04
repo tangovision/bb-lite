@@ -28,18 +28,18 @@
   "dependencies": {
     "@bb/domain": "workspace:*",
     "@bb/server-contract": "workspace:*",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@bb/runner": "workspace:*",
     "@bb/tsconfig": "workspace:*",
-    "@hono/node-server": "^1.19.11",
+    "@hono/node-server": "^2.1.6",
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/ws": "^8.18.1",
-    "hono": "^4.7.0",
+    "hono": "^4.13.16",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   }
 }

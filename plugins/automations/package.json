@@ -32,11 +32,11 @@
     "@bb/server-kit": "workspace:*",
     "@bb/shared-ui": "workspace:*",
     "cron-parser": "^5.5.0",
-    "zod": "^4.3.6",
+    "zod": "^4.6.6",
     "react": "^19.0.0"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
-    "vitest": "^4.1.1"
+    "vitest": "^4.1.11"
   }
 }
