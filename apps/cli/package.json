@@ -25,7 +25,7 @@
     "@bb/server": "workspace:*",
     "@bb/server-contract": "workspace:*",
     "@bb/thread-view": "workspace:*",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@bb/tsconfig": "workspace:*",

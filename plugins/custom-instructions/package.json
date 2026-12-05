@@ -30,8 +30,8 @@
     "@types/node": "^22.0.0",
     "better-sqlite3": "12.10.0",
     "cron-parser": "^5.5.0",
-    "hono": "4.11.9",
+    "hono": "4.13.16",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vitest": "^4.1.1"
+    "vitest": "^4.1.11"
   }
 }

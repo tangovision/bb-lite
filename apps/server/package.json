@@ -23,15 +23,15 @@
     "@bb/server-contract": "workspace:*",
     "@bb/server-kit": "workspace:*",
     "@bb/thread-view": "workspace:*",
-    "@hono/node-server": "^1.19.11",
+    "@hono/node-server": "^2.1.6",
     "@tailwindcss/node": "^4.3.0",
     "@tailwindcss/oxide": "^4.3.0",
     "better-sqlite3": "12.10.0",
     "esbuild": "^0.28.0",
-    "hono": "^4.7.0",
+    "hono": "^4.13.16",
     "mime-types": "^3.0.2",
-    "ws": "^8.19.0",
-    "zod": "^4.3.6"
+    "ws": "^8.23.0",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@bb/tsconfig": "workspace:*",

@@ -21,7 +21,7 @@
     "@bb/runner": "workspace:*",
     "@bb/server-contract": "workspace:*",
     "@bb/server-kit": "workspace:*",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@bb/tsconfig": "workspace:*",
